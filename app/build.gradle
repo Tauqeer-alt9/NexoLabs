@@ -4,6 +4,7 @@ plugins {
 }
 
 android {
+    namespace "com.example.androidwidget"
     compileSdk 33
     defaultConfig {
         applicationId "com.example.androidwidget"
