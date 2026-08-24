@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.androidwidget">
+
+    <uses-permission android:name="android.permission.SET_WALLPAPER" />
+
+    <application
+        android:allowBackup="true"
+        android:label="Nexa Labs"
+        android:supportsRtl="true">
+
+        <activity android:name=".MainActivity" />
+
+        <activity android:name=".WidgetConfigureActivity"
+            android:exported="true">
+        </activity>
+
+        <activity android:name=".PreviewActivity"
+            android:exported="true" />
+
+        <receiver android:name=".WidgetProvider"
+            android:label="Wallpaper Widget">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info" />
+        </receiver>
+
+        <receiver android:name=".WallpaperChangeReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.WALLPAPER_CHANGED" />
+            </intent-filter>
+        </receiver>
+
+    </application>
+</manifest>

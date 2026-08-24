@@ -1,0 +1,14 @@
+/.gradle
+/.idea
+/*.iml
+/local.properties
+/.gradle/
+/build/
+/app/build/
+**/build/
+/.DS_Store
+/.android/
+.gradle
+
+# Keystore
+/*.jks
